@@ -1,45 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
-    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Prayag Desale</title>
+<meta name="description" content="Prayag Desale lives in Pune. Former PM on stablecoin payments at Vortex Finance, now funemployed and building small things with AI.">
+<link rel="canonical" href="https://prayagdesale.xyz/">
+<meta property="og:title" content="Prayag Desale">
+<meta property="og:description" content="Lives in Pune. Funemployed, tinkering with AI.">
+<meta property="og:url" content="https://prayagdesale.xyz/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2318181b'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='17' font-weight='600' fill='%23fff' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/OpenRunde-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: "Open Runde"; font-weight: 400; font-display: swap; src: url(fonts/OpenRunde-Regular.woff2) format("woff2"); }
+  @font-face { font-family: "Open Runde"; font-weight: 500; font-display: swap; src: url(fonts/OpenRunde-Medium.woff2) format("woff2"); }
+  :root {
+    --bg: #ffffff;
+    --text: #18181b;
+    --muted: #71717a;
+    --soft: #52525b;
+    --faint: #a1a1aa;
+    --underline: #c4c4c8;
+  }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 400 14px/1.6 "Open Runde", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 96px 24px 72px;
+  }
+  h1 { margin: 0 0 40px; font-size: 1em; font-weight: 500; line-height: inherit; }
+  section { margin-bottom: 32px; }
+  h2 { margin: 0 0 8px; font-size: 1em; font-weight: 500; color: var(--soft); }
+  ul { margin: 0; padding: 0 0 0 1.2em; }
+  li { margin-bottom: 4px; text-wrap: pretty; }
+  li::marker { color: var(--faint); }
+  .rows { list-style: none; padding: 0; }
+  .rows li { margin-bottom: 10px; }
+  .rows .tag { color: var(--faint); }
+  .links { margin: 0; }
+  .note { margin: 0 0 8px; color: var(--soft); text-wrap: pretty; }
+  .links .tag { color: var(--faint); }
+  .rows p { margin: 0; color: var(--soft); text-wrap: pretty; }
+  a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--underline);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+    transition: text-decoration-color 0.15s;
+  }
+  a:hover { text-decoration-color: currentColor; }
+  footer { margin-top: 48px; color: var(--faint); }
+  @media (max-width: 480px) {
+    main { padding-top: 56px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Prayag Desale</h1>
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>Prayag Desale</title>
-  </head>
-  <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
+  <section>
+    <h2>A few things about me</h2>
+    <ul>
+      <li>I live in Pune, India.</li>
+      <li>Right now I&rsquo;m &ldquo;funemployed&rdquo;: tinkering with AI and shipping small things.</li>
+      <li>Running SEO experiments for my wife&rsquo;s clinic website.</li>
+      <li>Personal barista to my wife.</li>
+      <li>Learning to swim freestyle.</li>
+    </ul>
+  </section>
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
+  <section>
+    <h2>Things I&rsquo;ve built recently</h2>
+    <ul class="rows">
+      <li><a href="https://chromewebstore.google.com/detail/wishy-save-books-to-your/cmpppmhoikikmjnngmphkemeemojcoeg">Wishy</a> <span class="tag">&middot; Chrome extension</span>
+        <p>Built it for myself. I kept running out of recommendations when buying books, on Amazon or in a bookstore, so now any book I come across online goes straight to my Amazon wishlist.</p></li>
+      <li><a href="https://drydaytoday.in">drydaytoday.in</a> <span class="tag">&middot; Website</span>
+        <p>Started as a fun thing after a friend planned a house party on a dry day. It tells you whether today is one.</p></li>
+      <li><a href="https://rightspec.in">RightSpec</a> <span class="tag">&middot; Website</span>
+        <p>I needed passport-size photos for my swimming classes and wondered why I couldn&rsquo;t make them at home. Now it makes visa and passport photos in your browser.</p></li>
+      <li><a href="https://findrxyz.github.io/findr/">findr</a> <span class="tag">&middot; Website</span>
+        <p>Built during the Robinhood hype to discover token launches early. Apparently the scene is dead again.</p></li>
+    </ul>
+  </section>
 
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
-  </body>
+  <section>
+    <h2>Work</h2>
+    <ul class="rows">
+      <li>Vortex Finance <span class="tag">&middot; Product manager &middot; 2021&ndash;2026</span>
+        <p>Stablecoin payments.</p></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Say hi</h2>
+    <p class="note">Especially if you&rsquo;re building cross-border payments with stablecoins, or working on stablecoin payments in general.</p>
+    <p class="links"><a href="mailto:prayagd21@gmail.com">prayagd21@gmail.com</a> <span class="tag">&middot;</span> <a href="https://x.com/prayagdotde">X</a> <span class="tag">&middot;</span> <a href="https://github.com/prayagd">GitHub</a></p>
+  </section>
+
+  <footer>Updated 8 December 2026</footer>
+</main>
+</body>
 </html>
